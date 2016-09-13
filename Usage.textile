@@ -1,0 +1,26 @@
+h1. ibverbs-tests usage
+
+Command line to execute specific test suit:
+
+```./ibv_test --gtest_filter=<filter[:filter…]>```
+
+Example:
+
+```./ibv_test --gtest_filter=peerdirect_test*
+./ibv_test --gtest_filter=tc_ibv*:base_test*:rdma_test*
+./ibv_test --gtest_filter=odp/2.t2```
+
+
+|_.Feature      |_.GTEST filter	|_.Environment	|_.Hardware	|_.Developer|
+|Basic functionality	|tc_ibv*
+base_test* 
+rdma_test*	|MOFED, Upstream	|Golan/Shomron	|Artemy|
+|Cross channel	|tc_verbs*	|_TBD_	|Golan/Shomron	|_TBD_|
+|ODP	        |odp*    	|MOFED, Upstream	|Shomron	|Artemy|
+|Peer direct	|peerdirect_test*	|MOFED	|Two HCA devices Golan/Shomron 	|Artemy|
+|Tag matching	|tag_matching*	|Upstream	|SimX	|Artemy|
+|Vxlan 	        |_TBD_	        |MOFED	|Golan/Shomron Ethernet 	|Moses|
+|Flow steering	|_TBD_      	|MOFED	|Golan/Shomron Ethernet	|Moses|
+
+
+
