@@ -17,7 +17,8 @@ base_test*
 rdma_test*	|MOFED, Upstream	|Golan/Shomron	|Artemy|
 |Cross channel	|tc_verbs*	|_TBD_	|Golan/Shomron	|_TBD_|
 |ODP	        |odp*    	|MOFED, Upstream	|Shomron	|Artemy|
-|Peer direct	|peerdirect_test*	|MOFED	|Two HCA devices Golan/Shomron 	|Artemy|
+|Peer direct	|peerdirect_test*	|MOFED	|Two HCA devices Golan/Shomron +
+"io_peer_mem.ko":http://github.com/sbates130272/io_peer_mem	|Artemy|
 |Tag matching	|tag_matching*	|Upstream	|SimX	|Artemy|
 |Vxlan 	        |_TBD_	        |MOFED	|Golan/Shomron Ethernet 	|Moses|
 |Flow steering	|_TBD_      	|MOFED	|Golan/Shomron Ethernet	|Moses|
