@@ -14,14 +14,14 @@ Example:
 |_.Feature      |_.GTEST filter	|_.Environment	|_.Hardware	|_.Developer|
 |Basic functionality	|tc_ibv*
 base_test* 
-rdma_test*	|MOFED, Upstream	|ConnectIB/ConnectX4/ConnectX5	|Artemy|
-|Cross channel	|tc_verbs*	|_TBD_	|ConnectIB/ConnectX4/ConnectX5	|Artemy|
-|ODP	        |odp/*    	|MOFED, Upstream	|ConnectX4/ConnectX5	|Artemy|
-|Peer direct	|peerdirect_test*	|MOFED	|Two HCA devices ConnectIB/ConnectX4/ConnectX5 +
+rdma_test*	|MOFED, Upstream	|ConnectIB, ConnectX4, ConnectX5	|Artemy|
+|Cross channel	|tc_verbs*	|Upstream	|ConnectIB, ConnectX4, ConnectX5	|Artemy|
+|ODP	        |odp/*    	|MOFED, Upstream	|ConnectX4, ConnectX5	|Artemy|
+|Peer direct	|peerdirect_test*	|MOFED	|Two HCA devices ConnectIB, ConnectX4, ConnectX5 +
 "io_peer_mem.ko":http://github.com/sbates130272/io_peer_mem	|Artemy|
-|Tag matching	|tm/*	|Upstream	|SimX/ConnectX5	|Artemy|
-|Vxlan 	        |vxlan_test/*	        |MOFED, Upstream (root required)        |ConnectX4/ConnectX5 Ethernet 	|Artemy|
-|Flow steering	|flow_tag_test/*      	|MOFED, Upstream (root required)	|ConnectX4/ConnectX5 Ethernet	|Artemy|
+|Tag matching	|tm/*	|Upstream	|SimX, ConnectX5	|Artemy|
+|Vxlan 	        |vxlan_test/*	        |MOFED, Upstream (root required)        |ConnectX4, ConnectX5 Ethernet 	|Artemy|
+|Flow steering	|flow_tag_test/*      	|MOFED, Upstream (root required)	|ConnectX4, ConnectX5 Ethernet	|Artemy|
 
 
 
