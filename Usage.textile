@@ -22,6 +22,6 @@ rdma_test*	|MOFED, Upstream	|ConnectIB, ConnectX4, ConnectX5	|Artemy|
 |Tag matching	|tm/*	|Upstream	|SimX, ConnectX5	|Artemy|
 |Vxlan 	        |vxlan_test/*	        |MOFED, Upstream (root required)        |ConnectX4, ConnectX5 Ethernet 	|Artemy|
 |Flow steering	|flow_tag_test/*      	|MOFED, Upstream (root required)	|ConnectX4, ConnectX5 Ethernet	|Artemy|
-
+|DEVX           |devx.*                 |Upstream                   |ConnectX5 |Artemy|
 
 
